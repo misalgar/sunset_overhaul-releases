@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "0.1.4",
-  "apkUrl": "https://github.com/misalgar/sunset_overhaul-releases/releases/download/v0.1.4/sunset-0.1.4.apk",
-  "sha256": "c48ca82efcb4a4cd2996b2311419e744c64ac1cd720da501ac251d40c1466297",
-  "notes": "My List empty sections now link to their own category (Browse Series / Browse Live TV) instead of always Movies. Top-nav Down now lands on visible content after Back in Movies, Series and My List. Watch progress shows as a thin amber bar on posters with per-episode completion, and hero buttons say Resume / Play again. Live tile titles marquee smoothly on focus.",
+  "versionCode": 6,
+  "versionName": "0.2.0",
+  "apkUrl": "https://github.com/misalgar/sunset_overhaul-releases/releases/download/v0.2.0/sunset-0.2.0.apk",
+  "sha256": "41173647885189b47fe13094f37eaad06e310e7d40c6caadbc3b5b8e7ad9949a",
+  "notes": "Details heroes are rebalanced for TV so the next section peeks below the fold, and series reopen on the episode Play will start. The player gains an Options panel (speed 0.5-2.0x, Fit/Fill/Zoom, real audio and subtitle tracks) via the transport pill or the TV Menu key. Live TV now keeps a docked mini-player while you browse Live/Guide/PPV: OK expands without restarting, Back or the X closes and stops it, and leaving Live TV stops playback automatically.",
   "mandatory": false
 }
