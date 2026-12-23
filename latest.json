@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "0.2.0",
-  "apkUrl": "https://github.com/misalgar/sunset_overhaul-releases/releases/download/v0.2.0/sunset-0.2.0.apk",
-  "sha256": "41173647885189b47fe13094f37eaad06e310e7d40c6caadbc3b5b8e7ad9949a",
-  "notes": "Details heroes are rebalanced for TV so the next section peeks below the fold, and series reopen on the episode Play will start. The player gains an Options panel (speed 0.5-2.0x, Fit/Fill/Zoom, real audio and subtitle tracks) via the transport pill or the TV Menu key. Live TV now keeps a docked mini-player while you browse Live/Guide/PPV: OK expands without restarting, Back or the X closes and stops it, and leaving Live TV stops playback automatically.",
-  "mandatory": false
+    "versionCode":  7,
+    "versionName":  "0.3.0",
+    "apkUrl":  "https://github.com/misalgar/sunset_overhaul-releases/releases/download/v0.3.0/sunset-0.3.0.apk",
+    "sha256":  "c2b0afcdee68f3af3b27399a3e50ef8870f61d75fb46bcb533099be385a08353",
+    "notes":  "Trailers play inside Sunset, and one Back returns to the title. Sunset stays signed in when there is no connection, and dropped streams reconnect by themselves. Keep a live channel in a small player while you browse. New: programme reminders, a PIN for adult content, trending and similar titles, and recent searches. Versions of the same title are grouped, focus is easier to follow, and the app is much smaller.",
+    "mandatory":  false
 }
